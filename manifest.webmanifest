@@ -1,6 +1,6 @@
 {
-  "name": "Hủy cuối ngày KV QLTP",
-  "short_name": "Hủy cuối ngày",
+  "name": "Hủy Hàng",
+  "short_name": "Hủy Hàng",
   "description": "Báo cáo hủy cuối ngày: Thịt, Cá, Củ quả, trái cây",
   "lang": "vi",
   "start_url": "./",
